@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 240 64" width="240" height="64" role="img" aria-label="E-Went Electric Scooters Logo">
+  <defs>
+    <linearGradient id="ewentGrad" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#06B6D4" />
+      <stop offset="55%" stop-color="#10B981" />
+      <stop offset="100%" stop-color="#34D399" />
+    </linearGradient>
+    <linearGradient id="ewentRing" x1="0%" y1="100%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0EA5E9" />
+      <stop offset="100%" stop-color="#10B981" />
+    </linearGradient>
+  </defs>
+
+  <!-- Emblem Circle -->
+  <circle cx="32" cy="32" r="28" fill="#0B192C" stroke="url(#ewentRing)" stroke-width="2.5" />
+  <circle cx="32" cy="32" r="23" fill="none" stroke="url(#ewentGrad)" stroke-width="1" stroke-dasharray="4 3" opacity="0.55" />
+
+  <!-- Stylized 'e' + Electric Bolt -->
+  <path d="M41.5 29.5C41.5 23.8 37.2 19.5 31.5 19.5C25.5 19.5 21 24.2 21 31.8C21 39.2 25.6 44 32 44C36.3 44 39.6 41.8 41.1 38.4L36.8 36.8C35.9 38.6 34.2 39.6 32 39.6C28.4 39.6 26.1 37.3 25.8 33.6H41.3C41.4 32.3 41.5 30.8 41.5 29.5ZM26 29.5C26.5 26.2 28.7 23.9 31.6 23.9C34.5 23.9 36.6 26.1 36.8 29.5H26Z" fill="#F8FAFC" />
+  <path d="M35.5 12L28.5 23H33.5L30.5 31L39 20H34L35.5 12Z" fill="url(#ewentGrad)" />
+
+  <!-- Brand Wordmark -->
+  <text x="72" y="31" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="22" font-weight="800" letter-spacing="0.5" fill="#F8FAFC">
+    E-<tspan fill="url(#ewentGrad)">WENT</tspan>
+  </text>
+  <text x="73" y="47" font-family="system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif" font-size="10.5" font-weight="600" letter-spacing="1.8" fill="#94A3B8">
+    ELECTRIC SCOOTERS
+  </text>
+</svg>

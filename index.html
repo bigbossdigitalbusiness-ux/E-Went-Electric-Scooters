@@ -1,0 +1,562 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>E-Went Electric Scooters | Quantum UniTech — Belghoria, Kolkata</title>
+  <meta name="description" content="Authorized E-Went & Quantum Electric Scooter Dealer at 1/115, Block 1, Jatindas Nagar, Belghoria, Kolkata. Book a test ride, explore EV models, and calculate petrol savings." />
+  <link rel="icon" type="image/svg+xml" href="assets/images/logo.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@400;500;600;700;800&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Sticky Header -->
+  <header class="site-header" id="top">
+    <div class="container header-inner">
+      <a href="#top" class="brand-link" aria-label="E-Went Electric Scooters Home">
+        <img src="assets/images/logo.svg" alt="E-Went Electric Scooters Vector Logo" class="brand-logo" width="210" height="56" />
+      </a>
+
+      <nav class="desktop-nav" aria-label="Primary Navigation">
+        <a href="#models" class="nav-link">Scooters</a>
+        <a href="#calculator" class="nav-link">EV Savings</a>
+        <a href="#why-us" class="nav-link">Why Us</a>
+        <a href="#gallery" class="nav-link">Showroom</a>
+        <a href="#reviews" class="nav-link">Reviews</a>
+        <a href="#contact" class="nav-link">Visit Us</a>
+      </nav>
+
+      <div class="header-actions">
+        <a href="tel:+918100440011" class="btn btn-outline btn-sm header-call">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"/></svg>
+          <span>081004 40011</span>
+        </a>
+        <button type="button" class="btn btn-primary btn-sm open-booking-btn" data-model="General Enquiry">Book Test Ride</button>
+        <button type="button" class="mobile-menu-toggle" id="mobileMenuBtn" aria-label="Open Navigation Menu" aria-expanded="false" aria-controls="mobileDrawer">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobileDrawer" aria-hidden="true">
+      <nav class="mobile-nav" aria-label="Mobile Navigation">
+        <a href="#models" class="mobile-nav-link">Electric Scooters</a>
+        <a href="#calculator" class="mobile-nav-link">EV Savings Calculator</a>
+        <a href="#why-us" class="mobile-nav-link">Why E-Went Belghoria</a>
+        <a href="#gallery" class="mobile-nav-link">Showroom Gallery</a>
+        <a href="#reviews" class="mobile-nav-link">Customer Reviews</a>
+        <a href="#contact" class="mobile-nav-link">Showroom & Contact</a>
+        <div class="mobile-drawer-cta">
+          <a href="tel:+918100440011" class="btn btn-outline btn-full">Call 081004 40011</a>
+          <button type="button" class="btn btn-primary btn-full open-booking-btn" data-model="General Enquiry">Book Free Test Ride</button>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- 100% Width 3-Image Hero Slider (STRICTLY NO TEXT OVERLAY) -->
+    <section class="hero-slider-section" aria-label="Showroom Featured Slider">
+      <div class="hero-slider" id="heroSlider">
+        <div class="hero-slides" id="heroSlides">
+          <div class="hero-slide is-active">
+            <img src="assets/images/showroom-ewent-wall.jpg" alt="E-Went Electric Scooters Belghoria Showroom Interior" />
+          </div>
+          <div class="hero-slide">
+            <img src="assets/images/scooters-rabbitor-black.jpg" alt="Quantum Rabbitor and Blue Electric Scooters in Showroom" />
+          </div>
+          <div class="hero-slide">
+            <img src="assets/images/showroom-front.jpg" alt="E-Went Quantum UniTech Showroom Front in Belghoria" />
+          </div>
+        </div>
+
+        <button type="button" class="slider-arrow slider-prev" id="heroPrev" aria-label="Previous Slide">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="15 18 9 12 15 6"/></svg>
+        </button>
+        <button type="button" class="slider-arrow slider-next" id="heroNext" aria-label="Next Slide">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="9 18 15 12 9 6"/></svg>
+        </button>
+
+        <div class="slider-dots" id="heroDots" role="tablist" aria-label="Hero slide pagination">
+          <button type="button" class="slider-dot is-active" data-slide="0" aria-label="Slide 1" aria-selected="true"></button>
+          <button type="button" class="slider-dot" data-slide="1" aria-label="Slide 2" aria-selected="false"></button>
+          <button type="button" class="slider-dot" data-slide="2" aria-label="Slide 3" aria-selected="false"></button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Dealership Identity & Quick Action Strip (Below Hero Slider) -->
+    <section class="dealer-intro section-pad reveal">
+      <div class="container">
+        <div class="intro-card">
+          <div class="intro-content">
+            <div class="badge-row">
+              <span class="pill-badge pill-emerald">
+                <span class="pulse-dot"></span>
+                Open Daily: 10:30 AM – 9:00 PM
+              </span>
+              <span class="pill-badge pill-gold">★ 4.3 (60 Google Reviews)</span>
+            </div>
+            <h1>E-Went Electric Scooters &amp; Quantum UniTech — Belghoria</h1>
+            <p class="intro-subtitle">
+              Pride in Every Ride. Explore North Kolkata’s trusted electric scooty showroom at Jatindas Nagar, Belghoria. Zero-emission daily commuting with low running cost, stylish Indian road-ready designs, and dedicated after-sales service.
+            </p>
+            <div class="intro-meta">
+              <span>📍 1/115, Block 1, Jatindas Nagar, Belghoria, Kolkata 700056</span>
+            </div>
+          </div>
+          <div class="intro-actions">
+            <button type="button" class="btn btn-primary btn-lg open-booking-btn" data-model="Test Ride at Belghoria">
+              Book Free Test Ride
+            </button>
+            <a href="tel:+918100440011" class="btn btn-outline btn-lg">
+              Call 081004 40011
+            </a>
+            <a href="https://maps.app.goo.gl/aMsNDnFefsapzdH38" target="_blank" rel="noopener noreferrer" class="btn btn-ghost btn-lg">
+              Get Directions ↗
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Animated Stats Strip -->
+    <section class="stats-strip reveal" aria-label="Dealership Highlights">
+      <div class="container stats-grid">
+        <div class="stat-box">
+          <div class="stat-value"><span class="counter" data-target="4.3" data-decimals="1">0</span>★</div>
+          <div class="stat-label">Google Rating (60 Reviews)</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-value">₹<span class="counter" data-target="0.20" data-decimals="2">0</span></div>
+          <div class="stat-label">Approx. Running Cost / km</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-value"><span class="counter" data-target="100" data-decimals="0">0</span>%</div>
+          <div class="stat-label">Zero Petrol &amp; Zero Smoke</div>
+        </div>
+        <div class="stat-box">
+          <div class="stat-value"><span class="counter" data-target="7" data-decimals="0">0</span> Days</div>
+          <div class="stat-label">Open 10:30 AM – 9:00 PM</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Electric Scooters Lineup -->
+    <section class="models-section section-pad reveal" id="models">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Our Showroom Lineup</span>
+          <h2>Explore Electric Scooters</h2>
+          <p>Built for Indian city streets, daily office commutes, college rides, and family errands across Kolkata.</p>
+        </div>
+
+        <div class="filter-tabs" role="tablist" aria-label="Filter scooter models">
+          <button type="button" class="filter-btn is-active" data-filter="all">All Models</button>
+          <button type="button" class="filter-btn" data-filter="ewent">E-Went Series</button>
+          <button type="button" class="filter-btn" data-filter="quantum">Quantum UniTech</button>
+          <button type="button" class="filter-btn" data-filter="commute">City Commute</button>
+        </div>
+
+        <div class="models-grid" id="modelsGrid">
+          <!-- Model 1 -->
+          <article class="model-card" data-category="quantum commute">
+            <div class="model-media">
+              <img src="assets/images/scooters-rabbitor-black.jpg" alt="Quantum Rabbitor Electric Scooter" loading="lazy" />
+              <span class="model-tag">Best Seller</span>
+            </div>
+            <div class="model-body">
+              <div class="model-brand">Quantum UniTech</div>
+              <h3>Rabbitor Electric</h3>
+              <p>Sporty matte finish with bright LED headlamp, digital cluster, and smooth city acceleration.</p>
+              <ul class="spec-list">
+                <li><span>Range</span><strong>75–95 km / charge</strong></li>
+                <li><span>Charging</span><strong>4–5 Hrs Fast Charge</strong></li>
+                <li><span>Braking</span><strong>Front Disc / Drum</strong></li>
+              </ul>
+              <div class="model-actions">
+                <button type="button" class="btn btn-primary btn-full open-booking-btn" data-model="Quantum Rabbitor Electric">Book Test Ride</button>
+                <button type="button" class="btn btn-outline btn-full open-booking-btn" data-model="Price Quote: Quantum Rabbitor">Get On-Road Price</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Model 2 -->
+          <article class="model-card" data-category="ewent commute">
+            <div class="model-media">
+              <img src="assets/images/showroom-ewent-wall.jpg" alt="E-Went Pride Series Electric Scooter" loading="lazy" />
+              <span class="model-tag tag-cyan">Pride in Every Ride</span>
+            </div>
+            <div class="model-body">
+              <div class="model-brand">E-Went</div>
+              <h3>E-Went City Glide</h3>
+              <p>Lightweight, comfortable seating for two, spacious footboard, and effortless handling in traffic.</p>
+              <ul class="spec-list">
+                <li><span>Range</span><strong>70–85 km / charge</strong></li>
+                <li><span>Battery</span><strong>Detachable Lithium / Lead</strong></li>
+                <li><span>License</span><strong>Low-Speed Option Available</strong></li>
+              </ul>
+              <div class="model-actions">
+                <button type="button" class="btn btn-primary btn-full open-booking-btn" data-model="E-Went City Glide">Book Test Ride</button>
+                <button type="button" class="btn btn-outline btn-full open-booking-btn" data-model="Price Quote: E-Went City Glide">Get On-Road Price</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Model 3 -->
+          <article class="model-card" data-category="quantum">
+            <div class="model-media">
+              <img src="assets/images/scooters-yellow-red.jpg" alt="Quantum UniTech Vibrant Yellow and Red Scooters" loading="lazy" />
+              <span class="model-tag">Vibrant Colors</span>
+            </div>
+            <div class="model-body">
+              <div class="model-brand">Quantum UniTech</div>
+              <h3>Quantum Plasma / Spark</h3>
+              <p>Eye-catching yellow, red, and dual-tone finishes with high ground clearance for Indian roads.</p>
+              <ul class="spec-list">
+                <li><span>Range</span><strong>80–110 km / charge</strong></li>
+                <li><span>Motor</span><strong>High-Torque BLDC Hub</strong></li>
+                <li><span>Storage</span><strong>Wide Under-Seat Boot</strong></li>
+              </ul>
+              <div class="model-actions">
+                <button type="button" class="btn btn-primary btn-full open-booking-btn" data-model="Quantum Plasma / Spark">Book Test Ride</button>
+                <button type="button" class="btn btn-outline btn-full open-booking-btn" data-model="Price Quote: Quantum Plasma">Get On-Road Price</button>
+              </div>
+            </div>
+          </article>
+
+          <!-- Model 4 -->
+          <article class="model-card" data-category="ewent quantum commute">
+            <div class="model-media">
+              <img src="assets/images/customer-delivery.jpg" alt="Teal Family Electric Scooter Handover" loading="lazy" />
+              <span class="model-tag tag-emerald">Family Favorite</span>
+            </div>
+            <div class="model-body">
+              <div class="model-brand">E-Went &amp; Quantum</div>
+              <h3>Green Mobility Family</h3>
+              <p>Silent, reliable daily ride with reverse gear assist, anti-theft alarm, and USB phone charging.</p>
+              <ul class="spec-list">
+                <li><span>Range</span><strong>75–90 km / charge</strong></li>
+                <li><span>Features</span><strong>Reverse Mode &amp; USB</strong></li>
+                <li><span>Warranty</span><strong>Dealer Support Included</strong></li>
+              </ul>
+              <div class="model-actions">
+                <button type="button" class="btn btn-primary btn-full open-booking-btn" data-model="Green Mobility Family">Book Test Ride</button>
+                <button type="button" class="btn btn-outline btn-full open-booking-btn" data-model="Price Quote: Green Mobility Family">Get On-Road Price</button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Indian EV Savings Calculator -->
+    <section class="calculator-section section-pad reveal" id="calculator">
+      <div class="container">
+        <div class="calc-wrapper">
+          <div class="calc-info">
+            <span class="section-tag">Smart Commute Math</span>
+            <h2>Calculate Your Petrol vs. EV Savings</h2>
+            <p>See how much you save every month by switching from a petrol scooter to an E-Went or Quantum electric scooty in Kolkata.</p>
+
+            <div class="calc-controls">
+              <div class="control-group">
+                <div class="control-label">
+                  <label for="dailyKm">Daily Ride Distance</label>
+                  <strong id="dailyKmValue">30 km / day</strong>
+                </div>
+                <input type="range" id="dailyKm" min="10" max="100" step="5" value="30" />
+                <div class="range-hints"><span>10 km</span><span>50 km</span><span>100 km</span></div>
+              </div>
+
+              <div class="control-group">
+                <div class="control-label">
+                  <label for="petrolPrice">Petrol Price in Kolkata</label>
+                  <strong id="petrolPriceValue">₹105 / Litre</strong>
+                </div>
+                <input type="range" id="petrolPrice" min="90" max="125" step="1" value="105" />
+                <div class="range-hints"><span>₹90</span><span>₹105</span><span>₹125</span></div>
+              </div>
+            </div>
+          </div>
+
+          <div class="calc-results">
+            <div class="result-card highlight">
+              <span class="result-label">Estimated Monthly Savings</span>
+              <div class="result-amount" id="monthlySavings">₹1,935</div>
+              <span class="result-note">Based on ~45 km/L petrol mileage vs. ₹0.20/km EV charge</span>
+            </div>
+            <div class="result-pair">
+              <div class="result-card">
+                <span class="result-label">Annual Savings</span>
+                <div class="result-sub" id="yearlySavings">₹23,220</div>
+              </div>
+              <div class="result-card">
+                <span class="result-label">5-Year Savings</span>
+                <div class="result-sub" id="fiveYearSavings">₹1,16,100</div>
+              </div>
+            </div>
+            <button type="button" class="btn btn-primary btn-full open-booking-btn" data-model="EV Savings Enquiry">
+              Switch to Electric — Book Test Ride
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Why Choose Us -->
+    <section class="why-section section-pad reveal" id="why-us">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Authorized North Kolkata Dealer</span>
+          <h2>Why Riders Trust E-Went Belghoria</h2>
+          <p>Quantum UniTech — one of the renowned E-Scooter dealers in North Kolkata with transparent pricing and friendly service.</p>
+        </div>
+
+        <div class="features-grid">
+          <div class="feature-card">
+            <div class="feature-icon">⚡</div>
+            <h3>Authorized E-Went &amp; Quantum</h3>
+            <p>Genuine electric scooters directly from trusted brands with official warranty coverage.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">💳</div>
+            <h3>Easy EMI &amp; Finance</h3>
+            <p>Flexible monthly installment plans and quick paperwork right inside our Belghoria showroom.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">🔧</div>
+            <h3>Service &amp; Genuine Spares</h3>
+            <p>Dedicated technical support, battery health checks, and genuine spare parts availability.</p>
+          </div>
+          <div class="feature-card">
+            <div class="feature-icon">♿</div>
+            <h3>Welcoming Showroom</h3>
+            <p>Wheelchair-accessible seating and knowledgeable staff ready to guide first-time EV buyers.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Showroom Gallery with Lightbox -->
+    <section class="gallery-section section-pad reveal" id="gallery">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Real Showroom Photos</span>
+          <h2>Inside Our Belghoria Showroom</h2>
+          <p>Click any photo from our Google Business Profile to view full size.</p>
+        </div>
+
+        <div class="gallery-grid" id="galleryGrid">
+          <button type="button" class="gallery-item" data-full="assets/images/customer-delivery.jpg" data-caption="Happy Customer Key Handover — Belghoria Showroom">
+            <img src="assets/images/customer-delivery.jpg" alt="Happy Customer Key Handover" loading="lazy" />
+          </button>
+          <button type="button" class="gallery-item" data-full="assets/images/storefront-quantum.jpg" data-caption="Quantum E-Scooter / Quantum UniTech Storefront">
+            <img src="assets/images/storefront-quantum.jpg" alt="Quantum UniTech Storefront" loading="lazy" />
+          </button>
+          <button type="button" class="gallery-item" data-full="assets/images/showroom-quantum-wall.jpg" data-caption="Showroom Display — Quantum E-Scooter Lineup">
+            <img src="assets/images/showroom-quantum-wall.jpg" alt="Quantum E-Scooter Showroom Display" loading="lazy" />
+          </button>
+          <button type="button" class="gallery-item" data-full="assets/images/scooters-yellow-red.jpg" data-caption="Yellow & Red Electric Scooters Ready for Delivery">
+            <img src="assets/images/scooters-yellow-red.jpg" alt="Yellow and Red Electric Scooters" loading="lazy" />
+          </button>
+          <button type="button" class="gallery-item" data-full="assets/images/showroom-entrance.jpg" data-caption="Showroom Glass Entrance — Jatindas Nagar, Belghoria">
+            <img src="assets/images/showroom-entrance.jpg" alt="Showroom Entrance Belghoria" loading="lazy" />
+          </button>
+          <button type="button" class="gallery-item" data-full="assets/images/quantum-poster.jpg" data-caption="Quantum E-Bike — The Green Mobility">
+            <img src="assets/images/quantum-poster.jpg" alt="Quantum E-Bike The Green Mobility" loading="lazy" />
+          </button>
+          <button type="button" class="gallery-item" data-full="assets/images/scooters-topview.jpg" alt="Top view of parked scooters" data-caption="Ready-to-Ride Electric Scooters">
+            <img src="assets/images/scooters-topview.jpg" alt="Parked Electric Scooters Top View" loading="lazy" />
+          </button>
+          <button type="button" class="gallery-item" data-full="assets/images/showroom-front.jpg" data-caption="E-Went / Quantum UniTech Team & Showroom">
+            <img src="assets/images/showroom-front.jpg" alt="E-Went Team and Showroom" loading="lazy" />
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Google Reviews & Rating Section -->
+    <section class="reviews-section section-pad reveal" id="reviews">
+      <div class="container">
+        <div class="reviews-layout">
+          <div class="rating-summary">
+            <div class="rating-badge">
+              <img src="assets/images/gbp-avatar.jpg" alt="Google Business Profile Emblem" class="gbp-avatar" width="48" height="48" />
+              <div>
+                <div class="rating-score">4.3 <span>/ 5.0</span></div>
+                <div class="rating-stars" aria-label="4.3 out of 5 stars">★★★★☆</div>
+                <div class="rating-count">Based on 60 Google Reviews</div>
+              </div>
+            </div>
+            <div class="rating-bars">
+              <div class="bar-row"><span>5★</span><div class="bar-track"><div class="bar-fill" style="width:77%"></div></div><span>46</span></div>
+              <div class="bar-row"><span>4★</span><div class="bar-track"><div class="bar-fill" style="width:5%"></div></div><span>3</span></div>
+              <div class="bar-row"><span>3★</span><div class="bar-track"><div class="bar-fill" style="width:3%"></div></div><span>2</span></div>
+              <div class="bar-row"><span>2★</span><div class="bar-track"><div class="bar-fill" style="width:0%"></div></div><span>0</span></div>
+              <div class="bar-row"><span>1★</span><div class="bar-track"><div class="bar-fill" style="width:15%"></div></div><span>9</span></div>
+            </div>
+            <a href="https://maps.app.goo.gl/aMsNDnFefsapzdH38" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-full">
+              View All Reviews on Google Maps ↗
+            </a>
+          </div>
+
+          <div class="review-cards">
+            <article class="review-card">
+              <div class="review-stars">★★★★★</div>
+              <p>“Great collection of E-Went and Quantum electric scooters in Belghoria. Staff explained the battery range and charging cost clearly before our test ride.”</p>
+              <div class="review-author">North Kolkata Commuter • Verified Google Visitor</div>
+            </article>
+            <article class="review-card">
+              <div class="review-stars">★★★★★</div>
+              <p>“Smooth delivery experience and helpful after-sales guidance. Switching to an e-scooter has cut my daily office travel expenses drastically.”</p>
+              <div class="review-author">Belghoria EV Owner • Verified Google Visitor</div>
+            </article>
+            <article class="review-card">
+              <div class="review-stars">★★★★★</div>
+              <p>“Convenient location near Jatindas Nagar, open till 9 PM which made it easy to visit after work. Definitely worth a test ride.”</p>
+              <div class="review-author">Local Rider • Verified Google Visitor</div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact & Showroom Location -->
+    <section class="contact-section section-pad reveal" id="contact">
+      <div class="container">
+        <div class="section-head">
+          <span class="section-tag">Visit Us Today</span>
+          <h2>Showroom Address &amp; Enquiry</h2>
+          <p>Walk in for a free test ride between 10:30 AM and 9:00 PM, or send us a quick message below.</p>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-details">
+            <div class="info-tile">
+              <h3>Showroom Address</h3>
+              <p><strong>E-Went Electric Scooters (Quantum UniTech)</strong><br />
+              1/115, Block 1, Jatindas Nagar, Belghoria,<br />
+              Kolkata, West Bengal 700056<br />
+              <span class="muted">Plus Code: M95V+GV Kolkata, West Bengal</span></p>
+            </div>
+
+            <div class="info-tile">
+              <h3>Direct Contact Numbers</h3>
+              <div class="phone-links">
+                <a href="tel:+918100440011" class="phone-pill">📞 081004 40011</a>
+                <a href="tel:+918100440088" class="phone-pill">📞 810044 0088</a>
+              </div>
+              <div class="quick-links-row">
+                <a href="https://wa.me/918100440011?text=Hi%20E-Went%20Belghoria%2C%20I%20would%20like%20to%20enquire%20about%20an%20electric%20scooter." target="_blank" rel="noopener noreferrer" class="btn btn-emerald btn-sm">
+                  WhatsApp Enquiry
+                </a>
+                <a href="https://maps.app.goo.gl/aMsNDnFefsapzdH38" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
+                  Open in Google Maps ↗
+                </a>
+              </div>
+            </div>
+
+            <div class="info-tile">
+              <h3>Showroom Hours</h3>
+              <p>Monday – Sunday: <strong>10:30 AM – 9:00 PM</strong></p>
+            </div>
+          </div>
+
+          <form class="enquiry-form" id="contactForm" novalidate>
+            <h3>Request a Callback / Test Ride</h3>
+            <div class="form-group">
+              <label for="userName">Your Full Name *</label>
+              <input type="text" id="userName" name="name" placeholder="e.g., Rahul Chatterjee" required />
+            </div>
+            <div class="form-group">
+              <label for="userPhone">Mobile Number *</label>
+              <input type="tel" id="userPhone" name="phone" placeholder="10-digit mobile number" required pattern="[0-9+\s-]{10,15}" />
+            </div>
+            <div class="form-group">
+              <label for="userModel">Interested Model</label>
+              <select id="userModel" name="model">
+                <option value="General Enquiry">Help me choose a scooter</option>
+                <option value="Quantum Rabbitor Electric">Quantum Rabbitor Electric</option>
+                <option value="E-Went City Glide">E-Went City Glide</option>
+                <option value="Quantum Plasma / Spark">Quantum Plasma / Spark</option>
+                <option value="Green Mobility Family">Green Mobility Family</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="userMessage">Message (Optional)</label>
+              <textarea id="userMessage" name="message" rows="3" placeholder="Preferred test ride date, EMI query, or exchange details..."></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary btn-full">Send Enquiry</button>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/images/logo.svg" alt="E-Went Electric Scooters Logo" width="190" height="50" />
+        <p>1/115, Block 1, Jatindas Nagar, Belghoria, Kolkata, West Bengal 700056</p>
+      </div>
+      <div class="footer-links">
+        <a href="#models">Scooters</a>
+        <a href="#calculator">EV Savings</a>
+        <a href="#gallery">Showroom</a>
+        <a href="#reviews">Reviews</a>
+        <a href="tel:+918100440011">081004 40011</a>
+      </div>
+      <div class="footer-copy">
+        © <span id="currentYear">2026</span> E-Went Electric Scooters (Quantum UniTech) Belghoria. All rights reserved.
+      </div>
+    </div>
+  </footer>
+
+  <!-- Test Ride Booking Modal -->
+  <div class="modal-backdrop" id="bookingModal" role="dialog" aria-modal="true" aria-labelledby="modalTitle" hidden>
+    <div class="modal-card">
+      <button type="button" class="modal-close" id="closeModalBtn" aria-label="Close booking modal">✕</button>
+      <span class="section-tag">Belghoria Showroom</span>
+      <h3 id="modalTitle">Book Your Free Test Ride</h3>
+      <p class="modal-sub">Selected: <strong id="modalModelLabel">General Enquiry</strong></p>
+
+      <form id="modalForm" novalidate>
+        <div class="form-group">
+          <label for="modalName">Your Name *</label>
+          <input type="text" id="modalName" placeholder="Enter your full name" required />
+        </div>
+        <div class="form-group">
+          <label for="modalPhone">Phone Number *</label>
+          <input type="tel" id="modalPhone" placeholder="e.g., 98300 XXXXX" required />
+        </div>
+        <div class="form-group">
+          <label for="modalDate">Preferred Visit Date</label>
+          <input type="date" id="modalDate" />
+        </div>
+        <button type="submit" class="btn btn-primary btn-full">Confirm Test Ride Slot</button>
+      </form>
+    </div>
+  </div>
+
+  <!-- Lightbox Modal for Gallery -->
+  <div class="lightbox-backdrop" id="lightboxModal" role="dialog" aria-modal="true" aria-label="Image Preview" hidden>
+    <button type="button" class="lightbox-close" id="closeLightboxBtn" aria-label="Close image preview">✕</button>
+    <figure class="lightbox-figure">
+      <img src="" alt="" id="lightboxImg" />
+      <figcaption id="lightboxCaption"></figcaption>
+    </figure>
+  </div>
+
+  <!-- Toast Notification -->
+  <div class="toast" id="toast" role="status" aria-live="polite" hidden></div>
+
+  <script src="script.js"></script>
+</body>
+</html>
